@@ -1,6 +1,6 @@
 {
   "name": "geckoterminal-api",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A Node.js wrapper for the Geckoterminal API",
   "main": "dist/cjs/index.js",
   "module": "dist/esm/index.js",
