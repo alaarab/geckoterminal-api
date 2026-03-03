@@ -7,7 +7,7 @@
 
 import axios, { AxiosInstance, AxiosError } from 'axios';
 // Import package.json for version
-const pkg = require('../package.json');
+import pkg from '../package.json';
 import dotenv from 'dotenv';
 import {
   GeckoTerminalOptions,
@@ -25,7 +25,7 @@ import {
 } from './types.js';
 
 // Load environment variables
-dotenv.config();
+dotenv.config({ quiet: true });
 
 // Get the version from the package.json
 const { version } = pkg;
@@ -569,10 +569,10 @@ export class GeckoTerminal {
     const {
       timeframe = 'day',
       aggregate = 1,
-      before_timestamp,
+      before_timestamp: _before_timestamp,
       limit = 100,
       currency = 'usd',
-      token = 'base'
+      token: _token = 'base'
     } = options;
     
     // Validate timeframe
