@@ -47,12 +47,13 @@
     "@babel/preset-typescript": "^7.28.5",
     "@types/jest": "^30.0.0",
     "@types/node": "^25.3.3",
-    "@typescript-eslint/eslint-plugin": "^8.56.1",
-    "@typescript-eslint/parser": "^8.56.1",
-    "babel-jest": "^30.2.0",
-    "eslint": "^10.0.2",
-    "jest": "^30.2.0",
-    "ts-jest": "^29.4.6",
+    "@typescript-eslint/eslint-plugin": "^8.77.0",
+    "@typescript-eslint/parser": "^8.77.0",
+    "babel-jest": "^30.5.2",
+    "eslint": "^10.17.0",
+    "jest": "^30.5.2",
+    "jest-environment-node": "^30.5.2",
+    "ts-jest": "^29.4.16",
     "typescript": "^5.9.3"
   },
   "repository": {
@@ -61,5 +62,11 @@
   },
   "engines": {
     "node": ">=14.0.0"
+  },
+  "overrides": {
+    "test-exclude": {
+      "minimatch": "^11.0.28"
+    },
+    "glob": "^14.0.9"
   }
 }

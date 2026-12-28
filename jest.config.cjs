@@ -2,7 +2,7 @@ module.exports = {
   transform: {
     '^.+\\.(ts|js)$': ['babel-jest', { configFile: './babel.config.cjs' }]
   },
-  testEnvironment: 'node',
+  testEnvironment: '<rootDir>/live-api-environment.cjs',
   extensionsToTreatAsEsm: ['.ts'],
   moduleNameMapper: {
     '^(\\.{1,2}/.*)\\.js$': '$1'
